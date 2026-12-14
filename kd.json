@@ -56,52 +56,52 @@
         ],
         "PRESTIGE": [
             {
-                "id": 99,
-                "name": "CROWNELITE"
+                "merchant": 99,
+                "merchantName": "CROWNELITE"
             },
             {
-                "id": 96,
-                "name": "IMPERIAPRSTGE"
+                "merchant": 96,
+                "merchantName": "IMPERIAPRSTGE"
             },
             {
-                "id": 97,
-                "name": "MILLIONBETS"
+                "merchant": 97,
+                "merchantName": "MILLIONBETS"
             },
             {
-                "id": 93,
-                "name": "Missfortune"
+                "merchant": 93,
+                "merchantName": "Missfortune"
             },
             {
-                "id": 91,
-                "name": "moneymax88"
+                "merchant": 91,
+                "merchantName": "moneymax88"
             },
             {
-                "id": 94,
-                "name": "PFORTUNE"
+                "merchant": 94,
+                "merchantName": "PFORTUNE"
             },
             {
-                "id": 104,
-                "name": "PINWHEEL"
+                "merchant": 104,
+                "merchantName": "PINWHEEL"
             },
             {
-                "id": 88,
-                "name": "PRESTIGE"
+                "merchant": 88,
+                "merchantName": "PRESTIGE"
             },
             {
-                "id": 100,
-                "name": "SYLORAFROST"
+                "merchant": 100,
+                "merchantName": "SYLORAFROST"
             },
             {
-                "id": 98,
-                "name": "Sylorainfinity"
+                "merchant": 98,
+                "merchantName": "Sylorainfinity"
             },
             {
-                "id": 85,
-                "name": "Win88"
+                "merchant": 85,
+                "merchantName": "Win88"
             },
             {
-                "id": 102,
-                "name": "WINTER RICHES"
+                "merchant": 102,
+                "merchantName": "WINTER RICHES"
             }
         ]
     },
